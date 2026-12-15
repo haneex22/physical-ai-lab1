@@ -1,0 +1,2 @@
+﻿RMSE_Joint1;RMSE_Joint2;Final_Error_Joint1;Final_Error_Joint2;Final_Velocity_Joint1;Final_Velocity_Joint2;Stable;Actuator_Fault;Actuator_Fault_Time_s;Detector_Triggered;Detection_Time_s
+0.042106215092284266;0.07736070585029767;0.0005997479217809132;0.06103924560042284;0.5081462089218103;1.5993513226250267;False;False;;False;
